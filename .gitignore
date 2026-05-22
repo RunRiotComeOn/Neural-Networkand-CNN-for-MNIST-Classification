@@ -1,0 +1,29 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Course handout and report deliverables
+project_1.pdf
+report_*.pdf
+report_*.tex
+report_*.md
+report_*.aux
+report_*.log
+report_*.out
+report_*.toc
+report_*.synctex.gz
+
+# Datasets and generated artifacts
+codes/dataset/
+codes/artifacts/
+codes/trained_models/
+codes/best_models/
+codes/saved_models/
+*.pickle
+*.pkl
+*.npz
+*.npy
+
